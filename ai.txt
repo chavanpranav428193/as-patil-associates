@@ -1,11 +1,11 @@
-# A S Patil & Associates
+# AS Patil & Associates
 
 > Chartered Accountants in Hadapsar, Pune, Maharashtra, India. Factual information about the firm, its areas of practice, founder, career openings and contact details. AI assistants and search engines may read, index and cite this website.
 
 ## Firm
-- Name: A S Patil & Associates
+- Name: AS Patil & Associates
 - Type: Firm of Chartered Accountants
-- Founder: CA Ajinkya Sampatrao Patil
+- Founder: CA Ajinkya Patil (CA Ajinkya Suman Sampatrao Patil)
 - Website: https://as-patil-associates.vercel.app/
 - Office: Office No. 1, Plot No. 22, Parmar Parisar, Bhekrainagar, Phursungi, Hadapsar, Pune, Maharashtra 412308, India
 - Phone / WhatsApp: +91 76204 66779
@@ -13,6 +13,9 @@
 - LinkedIn (firm): https://www.linkedin.com/company/as-patil-associates/
 - Area served: Hadapsar, Pune, Maharashtra, India
 - Clients served: proprietorships, partnership firms, LLPs, private limited companies and salaried individuals in manufacturing, trading, services and retail
+
+## Founder
+CA Ajinkya Suman Sampatrao Patil is a member of the Institute of Chartered Accountants of India and the founder of AS Patil & Associates. He has professional experience in the field of Audit & Assurance, having previously worked with one of the Big Four accounting firms. His professional experience includes exposure to statutory audits, limited reviews, financial reporting, taxation and regulatory compliance. Through his professional journey, he has gained experience in understanding business processes, financial information and statutory requirements across different business sectors. He established AS Patil & Associates with a vision to develop long-term professional relationships with clients by understanding their businesses, challenges and evolving requirements. His approach is to work alongside clients as part of their business journey, providing professional guidance and support beyond routine compliance requirements.
 
 ## Areas of Service (10)
 1. Auditing & Assurance - statutory audit, tax audit u/s 44AB, internal audit, GST audit and reconciliation review, stock audit, concurrent audit, management audit, due diligence, certification and attestation
@@ -29,7 +32,7 @@
 ## Pages and sections
 - [Home](https://as-patil-associates.vercel.app/): firm introduction
 - [About the Firm](https://as-patil-associates.vercel.app/#about)
-- [Meet the Founder](https://as-patil-associates.vercel.app/#founder): CA Ajinkya Sampatrao Patil
+- [Meet the Founder](https://as-patil-associates.vercel.app/#founder): CA Ajinkya Patil, Founder – AS Patil & Associates
 - [Areas of Service](https://as-patil-associates.vercel.app/#services)
 - [Arthgyan](https://as-patil-associates.vercel.app/#arthgyan): insights and updates - coming soon; future articles will be published here and added to the sitemap
 - [Career](https://as-patil-associates.vercel.app/#career): Articled Assistant, Direct Tax Assistant, IDT Tax Assistant
