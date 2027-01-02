@@ -63,13 +63,13 @@ export default async function handler(req, res) {
     await writeJson('auth/otp.json', { // replaces any previous OTP (replay-safe)
       hash: hashOtp(otp), exp: Date.now() + OTP_SECONDS * 1000, attempts: 0, sentAt: Date.now(),
     });
-    const from = process.env.OTP_FROM_EMAIL || 'A S Patil & Associates <onboarding@resend.dev>';
+    const from = process.env.OTP_FROM_EMAIL || 'AS Patil & Associates <onboarding@resend.dev>';
     const mail = await fetch('https://api.resend.com/emails', {
       method: 'POST',
       headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({
         from, to: [adminEmail()],
-        subject: 'Admin portal login OTP — A S Patil & Associates',
+        subject: 'Admin portal login OTP — AS Patil & Associates',
         text: `Your admin portal OTP is ${otp}. It is valid for 5 minutes. If you did not request this, ignore this email and change the admin password.`,
       }),
     });
